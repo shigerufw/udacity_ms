@@ -32,6 +32,44 @@ udacity_ms/
 │   │   └── agent-basic-knowledge.md
 │   ├── project/
 │   │   ├── done/
+│   │   │   ├── system1/
+│   │   │   │   ├── queues/
+│   │   │   │   │   ├── auto.jsonl
+│   │   │   │   │   ├── liability.jsonl
+│   │   │   │   │   └── property_damage.jsonl
+│   │   │   │   ├── traces/
+│   │   │   │   │   ├── claim_01_kitchen_fire.jsonl
+│   │   │   │   │   ├── claim_02_stolen_bike.jsonl
+│   │   │   │   │   ├── claim_03_water_damage.jsonl
+│   │   │   │   │   ├── claim_04_neighbor_injury.jsonl
+│   │   │   │   │   ├── claim_05_auto_collision.jsonl
+│   │   │   │   │   ├── claim_06_low_confidence_escalation.jsonl
+│   │   │   │   │   ├── claim_07_tree_falls_on_car.jsonl
+│   │   │   │   │   └── claim_08_minor_porch_damage.jsonl
+│   │   │   │   ├── escalations.jsonl
+│   │   │   │   ├── pytest.log
+│   │   │   │   ├── run.log
+│   │   │   │   └── summary.md
+│   │   │   ├── system2/
+│   │   │   │   ├── budget.json
+│   │   │   │   ├── context.md
+│   │   │   │   ├── eval.jsonl
+│   │   │   │   ├── eval_control.jsonl
+│   │   │   │   ├── pytest.log
+│   │   │   │   └── run.log
+│   │   │   ├── system3/
+│   │   │   │   ├── config_snapshot/
+│   │   │   │   │   └── CLAUDE.md
+│   │   │   │   ├── claude_structure.txt
+│   │   │   │   ├── pytest.log
+│   │   │   │   └── validator.log
+│   │   │   ├── system4/
+│   │   │   │   ├── hot_state.json
+│   │   │   │   ├── pytest.log
+│   │   │   │   ├── shift_run.log
+│   │   │   │   └── shift_scratchpad.jsonl
+│   │   │   ├── README.md
+│   │   │   └── reflection-brief.md
 │   │   └── instructions/
 │   │       ├── projects/
 │   │       │   ├── Build a Claims Intake Agent with a stop_reason-Driven Loop/
@@ -180,6 +218,12 @@ udacity_ms/
 │   │       │   │           │   │   ├── system_prompt.py
 │   │       │   │           │   │   ├── tools.py
 │   │       │   │           │   │   └── tracer.py
+│   │       │   │           │   ├── claims_intake.egg-info/
+│   │       │   │           │   │   ├── dependency_links.txt
+│   │       │   │           │   │   ├── PKG-INFO
+│   │       │   │           │   │   ├── requires.txt
+│   │       │   │           │   │   ├── SOURCES.txt
+│   │       │   │           │   │   └── top_level.txt
 │   │       │   │           │   ├── fixtures/
 │   │       │   │           │   │   └── claims/
 │   │       │   │           │   │       ├── claim_01_kitchen_fire.json
@@ -382,6 +426,13 @@ udacity_ms/
 │   │       │   │       │   │   ├── scratchpad.py
 │   │       │   │       │   │   ├── state.py
 │   │       │   │       │   │   └── warm.py
+│   │       │   │       │   ├── shift_monitor.egg-info/
+│   │       │   │       │   │   ├── dependency_links.txt
+│   │       │   │       │   │   ├── entry_points.txt
+│   │       │   │       │   │   ├── PKG-INFO
+│   │       │   │       │   │   ├── requires.txt
+│   │       │   │       │   │   ├── SOURCES.txt
+│   │       │   │       │   │   └── top_level.txt
 │   │       │   │       │   ├── tests/
 │   │       │   │       │   │   ├── __init__.py
 │   │       │   │       │   │   ├── conftest.py
@@ -764,6 +815,13 @@ udacity_ms/
 │   │       │   │       │   │   ├── rules.py
 │   │       │   │       │   │   ├── skill.py
 │   │       │   │       │   │   └── tool_allowlist.py
+│   │       │   │       │   ├── ecommerce_team_config.egg-info/
+│   │       │   │       │   │   ├── dependency_links.txt
+│   │       │   │       │   │   ├── entry_points.txt
+│   │       │   │       │   │   ├── PKG-INFO
+│   │       │   │       │   │   ├── requires.txt
+│   │       │   │       │   │   ├── SOURCES.txt
+│   │       │   │       │   │   └── top_level.txt
 │   │       │   │       │   ├── fixtures/
 │   │       │   │       │   ├── src/
 │   │       │   │       │   │   ├── api/
@@ -1057,6 +1115,12 @@ udacity_ms/
 │   │       │   │       │   │   ├── run.py
 │   │       │   │       │   │   ├── tokens.py
 │   │       │   │       │   │   └── transcript.py
+│   │       │   │       │   ├── retail_context.egg-info/
+│   │       │   │       │   │   ├── dependency_links.txt
+│   │       │   │       │   │   ├── PKG-INFO
+│   │       │   │       │   │   ├── requires.txt
+│   │       │   │       │   │   ├── SOURCES.txt
+│   │       │   │       │   │   └── top_level.txt
 │   │       │   │       │   ├── scripts/
 │   │       │   │       │   │   └── generate_transcript.py
 │   │       │   │       │   ├── tests/
@@ -1106,7 +1170,8 @@ udacity_ms/
 │   │       │   ├── CODEOWNERS
 │   │       │   ├── LICENSE.md
 │   │       │   └── README.md
-│   │       └── Harness Engineering with Claude and Claude Code Project.md
+│   │       ├── Harness Engineering with Claude and Claude Code Project.md
+│   │       └── Pasted image 20261122114615.png
 │   ├── study_files/
 │   │   ├── deep-dive-1-claude-models-and-extended-thinking.ipynb
 │   │   ├── deep-dive-2-agentic-architecture-and-claude-code-config.ipynb

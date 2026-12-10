@@ -22,6 +22,11 @@ Claude.md
 # macOS
 .DS_Store
 
+# Editor / local working copies
+.vscode/
+**/study_files/local/
+**/solution/runs/
+
 # Python
 __pycache__/
 *.py[cod]
