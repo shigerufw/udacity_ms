@@ -2,6 +2,42 @@
 
 ```text
 udacity_ms/
+├── 00-introduction-in-machine-with-pytorch/
+│   ├── agent/
+│   │   └── agent-basic-knowledge.md
+│   ├── project/
+│   │   ├── done/
+│   │   └── instructions/
+│   ├── study_files/
+│   │   ├── deep-dive-1-tensors-in-pytorch.ipynb
+│   │   ├── deep-dive-2-neural-networks-in-pytorch.ipynb
+│   │   ├── deep-dive-3-training-neural-networks.ipynb
+│   │   ├── deep-dive-4-fashion-mnist.ipynb
+│   │   ├── deep-dive-5-inference-and-validation.ipynb
+│   │   ├── deep-dive-6-saving-and-loading-models.ipynb
+│   │   ├── deep-dive-7-loading-image-data.ipynb
+│   │   └── deep-dive-8-transfer-learning.ipynb
+│   ├── udacity_files/
+│   │   ├── assets/
+│   │   ├── Cat_Dog_data/
+│   │   ├── fc_model.py
+│   │   ├── helper.py
+│   │   ├── Part 1 - Tensors in PyTorch (Exercises).ipynb
+│   │   ├── Part 1 - Tensors in PyTorch (Solution).ipynb
+│   │   ├── Part 2 - Neural Networks in PyTorch (Exercises).ipynb
+│   │   ├── Part 2 - Neural Networks in PyTorch (Solution).ipynb
+│   │   ├── Part 3 - Training Neural Networks (Exercises).ipynb
+│   │   ├── Part 3 - Training Neural Networks (Solution).ipynb
+│   │   ├── Part 4 - Fashion-MNIST (Exercises).ipynb
+│   │   ├── Part 4 - Fashion-MNIST (Solution).ipynb
+│   │   ├── Part 5 - Inference and Validation (Exercises).ipynb
+│   │   ├── Part 5 - Inference and Validation (Solution).ipynb
+│   │   ├── Part 6 - Saving and Loading Models.ipynb
+│   │   ├── Part 7 - Loading Image Data (Exercises).ipynb
+│   │   ├── Part 7 - Loading Image Data (Solution).ipynb
+│   │   ├── Part 8 - Transfer Learning (Exercises).ipynb
+│   │   └── Part 8 - Transfer Learning (Solution).ipynb
+│   └── README.md
 ├── 01-agentic-basics/
 │   ├── agent/
 │   │   └── agent-basic-knowledge.md
