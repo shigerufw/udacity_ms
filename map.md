@@ -7,16 +7,21 @@ udacity_ms/
 │   │   └── agent-basic-knowledge.md
 │   ├── project/
 │   │   ├── done/
+│   │   │   └── CIFAR-10_Image_Classifier-STARTER (2).ipynb
 │   │   └── instructions/
+│   │       ├── CIFAR-10_Image_Classifier-STARTER.ipynb
+│   │       └── Introduction to Machine Learning with Pytorch.md
 │   ├── study_files/
 │   │   ├── deep-dive-1-tensors-in-pytorch.ipynb
+│   │   ├── deep-dive-10-complete-pytorch-nn-mastery-guide.ipynb
 │   │   ├── deep-dive-2-neural-networks-in-pytorch.ipynb
 │   │   ├── deep-dive-3-training-neural-networks.ipynb
 │   │   ├── deep-dive-4-fashion-mnist.ipynb
 │   │   ├── deep-dive-5-inference-and-validation.ipynb
 │   │   ├── deep-dive-6-saving-and-loading-models.ipynb
 │   │   ├── deep-dive-7-loading-image-data.ipynb
-│   │   └── deep-dive-8-transfer-learning.ipynb
+│   │   ├── deep-dive-8-transfer-learning.ipynb
+│   │   └── deep-dive-9-custom-cnn-and-inception-in-pytorch.ipynb
 │   ├── udacity_files/
 │   │   ├── assets/
 │   │   ├── Cat_Dog_data/
