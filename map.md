@@ -1940,6 +1940,32 @@ udacity_ms/
 │   ├── study_files/
 │   ├── udacity_files/
 │   └── README.md
+├── 04-unsupervised-learning/
+│   ├── agent/
+│   ├── project/
+│   │   ├── done/
+│   │   └── instructions/
+│   ├── study_files/
+│   │   ├── deep-dive-1-kmeans-and-feature-scaling.ipynb
+│   │   ├── deep-dive-2-hierarchical-clustering.ipynb
+│   │   ├── deep-dive-3-dbscan-density-clustering.ipynb
+│   │   ├── deep-dive-4-gmm-and-cluster-validation.ipynb
+│   │   ├── deep-dive-5-pca-dimensionality-reduction.ipynb
+│   │   ├── deep-dive-6-random-projection.ipynb
+│   │   └── deep-dive-7-independent-component-analysis.ipynb
+│   ├── udacity_files/
+│   │   ├── Changing K - Solution.ipynb
+│   │   ├── DBSCAN Notebook [SOLUTION].ipynb
+│   │   ├── Feature Scaling - Solution.ipynb
+│   │   ├── GMM Clustering and Cluster Validation Lab [SOLUTION].ipynb
+│   │   ├── GMM_Clustering_Validation_with_Silhouette_Coefficient_Solution.ipynb
+│   │   ├── Hierarchical Clustering Lab [SOLUTION].ipynb
+│   │   ├── Independent Component Analysis Lab [SOLUTION].ipynb
+│   │   ├── Interpret_PCA_Results_Solution.ipynb
+│   │   ├── PCA_1_Solution.ipynb
+│   │   ├── PCA_Mini_Project_Solution.ipynb
+│   │   └── Random_Projection_Solution.ipynb
+│   └── README.md
 ├── CLAUDE.md
 ├── generate_map.py
 └── README.md
